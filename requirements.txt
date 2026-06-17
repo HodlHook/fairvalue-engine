@@ -1,0 +1,3 @@
+# The engine (spot.py, vol.py, fair_value.py) and the tests use only the Python
+# standard library. pytest is needed only to run the test suite.
+pytest>=7.0
